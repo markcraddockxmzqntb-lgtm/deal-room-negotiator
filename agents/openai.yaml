@@ -1,0 +1,7 @@
+interface:
+  display_name: "特朗普谈判｜强势交易红队"
+  short_description: "审计筹码、底线、让步与虚假压力，生成强势但诚实的谈判会议方案"
+  default_prompt: "使用 $deal-room-negotiator 审计这场谈判的筹码、底线、让步交换和成交路径。"
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/icon.svg"
+  brand_color: "#146C94"
